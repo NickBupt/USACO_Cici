@@ -1,0 +1,3 @@
+/Users/gongzhehao/Cici/cmake-build-debug/CMakeFiles/Cici.dir
+/Users/gongzhehao/Cici/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/gongzhehao/Cici/cmake-build-debug/CMakeFiles/rebuild_cache.dir
